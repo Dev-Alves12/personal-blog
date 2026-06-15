@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BLOG</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Blog de Tecnologia e Desenvolvimento Web</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">Sobre Mim</a>
+            <a href="curriculum.html">Currículo</a>
+            <a href="contact.html">Contato</a>
+            <a href="receitas.html">Receitas</a>
+        </nav><br>
+        <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+        <div class="acessibilidade">
+            <button onclick="toggleAcessibilidade()">
+                ♿ Acessibilidade
+            </button>
+
+            <div id="menu-acessibilidade" class="menu-acessibilidade">
+                <button onclick="alterarFonte(10)">Aumentar Texto</button>
+                <button onclick="alterarFonte(-10)">Diminuir Texto</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="hero">
+            <h2>Últimas Notícias de Tecnologia</h2>
+
+            <div class="grid">
+
+                <div class="card">
+                    <h3>🤖 Inteligência Artificial continua crescendo</h3>
+                    <p>
+                        Empresas de tecnologia seguem investindo bilhões de dólares
+                        em soluções baseadas em Inteligência Artificial para aumentar
+                        produtividade e automatizar processos.
+                    </p>
+                    <small>Fonte: OpenAI, Google e Microsoft</small>
+                </div>
+
+                <div class="card">
+                    <h3>💻 Desenvolvimento Web em alta</h3>
+                    <p>
+                        A demanda por desenvolvedores Front-end e Full Stack continua
+                        crescendo devido à transformação digital das empresas.
+                    </p>
+                    <small>Fonte: Stack Overflow Developer Survey</small>
+                </div>
+
+                <div class="card">
+                    <h3>🔒 Segurança Digital ganha destaque</h3>
+                    <p>
+                        Com o aumento dos ataques cibernéticos, empresas reforçam
+                        investimentos em proteção de dados e segurança da informação.
+                    </p>
+                    <small>Fonte: Relatórios de Cybersecurity</small>
+                </div>
+
+            </div>
+            <footer>Projeto desenvolvido para Web Lab - UPF</footer>
+            <script src="js/script.js"></script>
+</body>
+
+</html>

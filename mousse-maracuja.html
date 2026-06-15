@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mousse-maracuja.html</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<h1>Blog de Tecnologia e Desenvolvimento Web</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">Sobre Mim</a>
+<a href="curriculum.html">Currículo</a>
+<a href="contact.html">Contato</a>
+<a href="receitas.html">Receitas</a>
+</nav><br>
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+<div class="acessibilidade">
+    <button onclick="toggleAcessibilidade()">
+        ♿ Acessibilidade
+    </button>
+
+    <div id="menu-acessibilidade" class="menu-acessibilidade">
+        <button onclick="alterarFonte(10)">Aumentar Texto</button>
+        <button onclick="alterarFonte(-10)">Diminuir Texto</button>
+    </div>
+</div>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Mousse de Maracujá</h2>
+
+<img
+    src="assets/mousse-de-maracuja.webp"
+    alt="Mousse de Maracujá"
+    class="img-receita"
+>
+
+<h3>Ingredientes</h3>
+<ul>
+<li>1 lata de leite condensado</li>
+<li>1 caixa de creme de leite</li>
+<li>200ml de suco concentrado de maracujá</li>
+</ul>
+
+<h3>Modo de Preparo</h3>
+<ol>
+<li>Adicione todos os ingredientes no liquidificador.</li>
+<li>Bata por aproximadamente 3 minutos.</li>
+<li>Coloque em uma travessa.</li>
+<li>Leve à geladeira por 2 horas.</li>
+<li>(Opicional) Coloque a polpa da fruta em cima da mousse.</li>
+<li>Sirva gelado.</li>
+</ol>
+</div>
+
+</div>
+<footer>Projeto desenvolvido para Web Lab - UPF</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
